@@ -1,0 +1,29 @@
+name: 🐛 Bug Report
+description: Report an issue with an existing skill template
+title: "[Bug] <skill-name>"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Describe the problem and how to reproduce it."
+  - type: input
+    id: skill-name
+    attributes:
+      label: Affected Skill
+      placeholder: cgp-grey-style
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      placeholder: What's wrong? What did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: 1. Open SKILL.md ... 2. ...
+    validations:
+      required: true

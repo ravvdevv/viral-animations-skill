@@ -1,0 +1,58 @@
+name: 🎬 New Skill Proposal
+description: Suggest a new animation/video style skill for the collection
+title: "[New Skill] <style-name>"
+labels: ["enhancement", "new-skill"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for suggesting a new skill! Please fill out the form below."
+  - type: input
+    id: style-name
+    attributes:
+      label: Style / Creator Name
+      description: e.g. "Kurzgesagt", "Thomas Frank", "PolyMatter"
+      placeholder: Kurzgesagt-style
+    validations:
+      required: true
+  - type: input
+    id: folder-name
+    attributes:
+      label: Folder Name (kebab-case)
+      description: e.g. kurzgesagt-style
+      placeholder: kurzgesagt-style
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      placeholder: A one-line summary of the style and when to use it.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - 3D Animation
+        - 2D Motion Graphics
+        - 2.5D Parallax
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options:
+        - 9:16
+        - 16:9
+    validations:
+      required: true
+  - type: input
+    id: tech
+    attributes:
+      label: Tech Stack
+      description: Comma-separated, e.g. Vite, Three.js, SVG/Canvas
+      placeholder: Vite, Three.js, WebGL
+    validations:
+      required: true
