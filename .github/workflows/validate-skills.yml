@@ -1,0 +1,65 @@
+name: Validate Skills
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate SKILL.md frontmatter
+        run: |
+          pip install pyyaml
+          python3 - <<'PY'
+          import os, sys, yaml, glob
+
+          errors = []
+          skill_files = glob.glob("*/SKILL.md")
+
+          if not skill_files:
+              print("❌ No SKILL.md files found")
+              sys.exit(1)
+
+          for path in sorted(skill_files):
+              with open(path, encoding="utf-8") as f:
+                  content = f.read()
+
+              if not content.startswith("---\n"):
+                  errors.append(f"{path}: missing YAML frontmatter")
+                  continue
+
+              try:
+                  end = content.index("\n---\n", 4)
+                  frontmatter = yaml.safe_load(content[4:end])
+              except (ValueError, yaml.YAMLError) as e:
+                  errors.append(f"{path}: invalid YAML frontmatter - {e}")
+                  continue
+
+              required = ["name", "description", "category", "format", "tech"]
+              for field in required:
+                  if field not in frontmatter:
+                      errors.append(f"{path}: missing frontmatter field '{field}'")
+
+              # Folder name should match frontmatter name (kebab-case)
+              folder = os.path.dirname(path)
+              if frontmatter.get("name") != folder:
+                  errors.append(f"{path}: frontmatter name '{frontmatter.get('name')}' doesn't match folder '{folder}'")
+
+          if errors:
+              print("❌ Validation failed:")
+              for e in errors:
+                  print(f"  - {e}")
+              sys.exit(1)
+
+          print(f"✅ All {len(skill_files)} SKILL.md files valid")
+          PY
