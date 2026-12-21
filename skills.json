@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "3d-map-explainer",
+      "folder": "3d-map-explainer",
+      "title": "3D Map Explainer — Mixed-Media Relief Maps",
+      "description": "Photographic 3D satellite/relief maps on cobalt blueprint desks, die-cut stickers, hand-lettered annotations.",
+      "category": "3D Animation",
+      "format": "9:16",
+      "tech": ["Vite", "SVG/Canvas", "WebGL", "Playwright", "FFmpeg"],
+      "category_emoji": "🗺️"
+    },
+    {
+      "name": "all_answers_science",
+      "folder": "all_answers_science",
+      "title": "All Answers — Visual Science, Paradox & Logic Puzzle",
+      "description": "Crisp blueprint SVG/Canvas diagrams, live counters, naive-trap vs winning-proof comparisons.",
+      "category": "2D Motion Graphics",
+      "format": "9:16",
+      "tech": ["Vite", "SVG/Canvas", "Three.js", "Playwright", "FFmpeg"],
+      "category_emoji": "🧠"
+    },
+    {
+      "name": "cgp-grey-style",
+      "folder": "cgp-grey-style",
+      "title": "CGP Grey — Deadpan Infotainment Video Essay",
+      "description": "Flat vector cartoon-comic hosts, flag-dressed nations, pull-down lecture screens, vector maps and charts.",
+      "category": "2D Motion Graphics",
+      "format": "16:9",
+      "tech": ["Vite", "SVG/Canvas", "Three.js", "Playwright", "FFmpeg"],
+      "category_emoji": "🧵"
+    },
+    {
+      "name": "engineered_within_3d",
+      "folder": "engineered_within_3d",
+      "title": "EngineeredWithin — 3D Mechanical Engineering Cutaway",
+      "description": "Procedural 3D mechanisms, meshed gears, X-ray shells, glowing energy and fluid flows.",
+      "category": "3D Animation",
+      "format": "16:9",
+      "tech": ["Three.js", "Vite", "WebGL", "Playwright", "FFmpeg"],
+      "category_emoji": "⚙️"
+    },
+    {
+      "name": "fern_3d_documentary",
+      "folder": "fern_3d_documentary",
+      "title": "Fern — 3D Noir Investigative Documentary",
+      "description": "Atmospheric 3D noir dioramas, minimalist stylized figures, dark-mode tactical maps, HUD overlays.",
+      "category": "3D Animation",
+      "format": "16:9",
+      "tech": ["Three.js", "Vite", "WebGL", "Playwright", "FFmpeg"],
+      "category_emoji": "🕵️"
+    },
+    {
+      "name": "minutephysics_explainer",
+      "folder": "minutephysics_explainer",
+      "title": "MinutePhysics — 2D Whiteboard Hand-Drawn Marker Doodle",
+      "description": "SVG live felt-tip drawing with ink wobble, warm paper texture, Sharpie color-coding.",
+      "category": "2D Motion Graphics",
+      "format": "16:9",
+      "tech": ["Vite", "SVG/Canvas", "Playwright", "FFmpeg"],
+      "category_emoji": "✏️"
+    },
+    {
+      "name": "paint_explainer",
+      "folder": "paint_explainer",
+      "title": "The Paint Explainer — MS-Paint Comic & Meme-Face Listicle",
+      "description": "Oversized meme-adjacent heads on comic bodies, white top banner, crude flat-painted backdrops.",
+      "category": "2D Motion Graphics",
+      "format": "9:16",
+      "tech": ["Vite", "SVG/Canvas", "Playwright", "FFmpeg"],
+      "category_emoji": "🖌️"
+    },
+    {
+      "name": "rick_clips_3d_explainer",
+      "folder": "rick_clips_3d_explainer",
+      "title": "Rick Clips — 2D Comic Figures Inside Painted 3D Worlds",
+      "description": "Comic ink-outline figures layered into hand-painted contour-lined 3D scenes.",
+      "category": "3D Animation",
+      "format": "9:16",
+      "tech": ["Three.js", "Vite", "WebGL", "Playwright", "FFmpeg"],
+      "category_emoji": "🎥"
+    },
+    {
+      "name": "roblox_style_3d",
+      "folder": "roblox_style_3d",
+      "title": "PixelatePast — Blocky 3D Character Storytime (Roblox Style)",
+      "description": "Articulated blocky 3D character rigs, swappable expressive 2D faces, stylized 3D town sets.",
+      "category": "3D Animation",
+      "format": "9:16",
+      "tech": ["Three.js", "Vite", "WebGL", "Playwright", "FFmpeg"],
+      "category_emoji": "🧱"
+    },
+    {
+      "name": "vox_style_explainer",
+      "folder": "vox_style_explainer",
+      "title": "Vox — Editorial Mixed-Media & Data Explainer",
+      "description": "HTML5/SVG/Canvas/Three.js mixed-media collage, yellow highlighter swipes, animated charts and maps.",
+      "category": "2D Motion Graphics",
+      "format": "16:9",
+      "tech": ["Vite", "SVG/Canvas", "Three.js", "Playwright", "FFmpeg"],
+      "category_emoji": "📰"
+    },
+    {
+      "name": "zackd_films_explainer",
+      "folder": "zackd_films_explainer",
+      "title": "Zack D. Films — 3D PBR Visual & Physics Explainer",
+      "description": "Clean stylized PBR/cutaway 3D models, physics simulations, ultra-tight 35–55s hooks.",
+      "category": "3D Animation",
+      "format": "9:16",
+      "tech": ["Three.js", "Vite", "WebGL", "Playwright", "FFmpeg"],
+      "category_emoji": "🔬"
+    },
+    {
+      "name": "zelva_parallax_story",
+      "folder": "zelva_parallax_story",
+      "title": "ZelvaStudio — 2.5D Hand-Drawn Ink-Wash Parallax Storytelling",
+      "description": "Multi-plane Z-depth staging, retro ink-wash illustrated cutouts, still-to-film 3D camera moves.",
+      "category": "2D Motion Graphics",
+      "format": "16:9",
+      "tech": ["Vite", "Three.js", "WebGL", "Playwright", "FFmpeg"],
+      "category_emoji": "🎞️"
+    }
+  ],
+  "categories": [
+    {
+      "key": "3d-animation",
+      "label": "3D Animation",
+      "emoji": "🎬",
+      "count": 6
+    },
+    {
+      "key": "2d-motion-graphics",
+      "label": "2D Motion Graphics",
+      "emoji": "🎨",
+      "count": 6
+    }
+  ],
+  "formats": [
+    {
+      "key": "9:16",
+      "label": "Vertical (Shorts / TikTok / Reels)",
+      "count": 6
+    },
+    {
+      "key": "16:9",
+      "label": "Widescreen (YouTube)",
+      "count": 6
+    }
+  ]
+}
